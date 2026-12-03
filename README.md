@@ -29,3 +29,6 @@ Where:
 
 ## Author
 ECE Student | Embedded Systems & IoT Enthusiast
+## 📸 Project Output
+
+![Ohm's Law Calculator Output](ohms-law-output.png)
